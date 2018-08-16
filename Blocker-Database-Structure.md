@@ -8,7 +8,6 @@ name | description
 [users](#users) | 사용자 계정 정보
 [candidates](#candidates) | 후보자 정보
 [elections](#elections) | 선거유형 정보
-[parties](#parties) | 정당 정보
 ---
 
 ### sessions
@@ -41,7 +40,7 @@ column|datatype|description|PK|FK|NN
 election_id|INT(2)|선거유형 id|ㅇ|ㅇ|ㅇ
 number|INT(2)|기호|ㅇ| |ㅇ
 name|VARCHAR(255)|이름| | |ㅇ
-party_id|INT(2)|정당 id| |ㅇ|ㅇ
+party|VARCHAR(255)|정당명| | |ㅇ
 birth|DATE|생년월일| | |ㅇ
 gender|VARCHAR(255)|성별| | |ㅇ
 campaign_link|VARCHAR(255)|유세 정보 링크| | |ㅇ
@@ -53,12 +52,4 @@ column|datatype|description|PK|FK|NN|AI
 ---|---|---|---|---|---|---
 id|INT(2)|선거유형 id|ㅇ| |ㅇ|ㅇ|
 name|VARCHAR(255)|선거유형| | |ㅇ| |
----
-
-### parties
-
-column|datatype|description|PK|FK|NN|AI
----|---|---|---|---|---|---
-id|INT(2)|정당 id|ㅇ| |ㅇ|ㅇ|
-name|VARCHAR(255)|정당명| | |ㅇ| |
 ---
