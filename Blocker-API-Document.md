@@ -206,6 +206,7 @@ body 없음
 
 key|type|description
 ---|---|---
+election_id|int|선거유형 id
 number|int|기호
 name|string|후보자명
 party|string|정당명
