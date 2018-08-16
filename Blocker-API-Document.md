@@ -77,7 +77,7 @@ POST /auth/register
 {
    "auth_id": "jobata",
    "password": "1234",
-   "username": "조바타",
+   "name": "조바타",
    "gender": "남성",
    "birth": "1993-07-13",
    "tel": "010-1234-5678",
@@ -116,7 +116,7 @@ key|type|description
 ---|---|---
 auth_id|string|인증 id
 password|string|인증 pw
-username|string|이름
+name|string|이름
 gender|string|성별
 birth|string|생년월일
 tel|string|전화번호
