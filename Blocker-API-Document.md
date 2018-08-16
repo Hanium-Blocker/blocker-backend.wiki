@@ -127,7 +127,7 @@ region|string|지역
 
 **URI**
 ```
-GET /user/vote
+GET /user/election
 ```
 **REQUEST**
 ```
