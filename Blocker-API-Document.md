@@ -10,6 +10,8 @@ name | method | uri
 --- | --- | ---
 [로그인](#로그인) | POST | /auth/login
 [회원가입](#회원가입) | POST | /auth/register
+[선거유형 조회하기](#선거유형-조회하기) | GET | /user/election
+[후보자 조회하기](#후보자-조회하기) | GET | /user/election/{electionId}/candidate
 ---
 
 ### 로그인
@@ -119,4 +121,92 @@ gender|string|성별
 birth|string|생년월일
 tel|string|전화번호
 region|string|지역
+---
+
+### 선거유형 조회하기
+
+**URI**
+```
+GET /user/vote
+```
+**REQUEST**
+```
+body 없음
+```
+**RESPONSE**
+```json
+[
+   {
+      "election_id": 1,
+      "election_name": "제16대 대통령선거"
+   },
+   {
+      "election_id": 2,
+      "election_name": "제17대 대통령선거"
+   },
+   {
+      "election_id": 3,
+      "election_name": "제18대 대통령선거"
+   }
+]
+```
+
+**DESCRIPTION OF THE FIELD** [To Top](#api)
+
+key|type|description
+---|---|---
+election_id|int|선거유형 id
+election_name|string|선거유형
+---
+
+### 후보자 조회하기
+
+**URI**
+```
+GET /user/election/{electionId}/candidate
+```
+**REQUEST**
+```
+body 없음
+```
+**RESPONSE**
+```json
+[
+   {
+      "number": 1,
+      "name": "문재인",
+      "party": "더불어민주당",
+      "birth": "1953-01-24",
+      "gender": "남성",
+      "campaign_link": "https://github.com/Hanium-Blocker/blocker-backend/wiki/Blocker-API-Document/_edit",
+   },
+   {
+      "number": 2,
+      "name": "홍준표",
+      "party": "자유한국당",
+      "birth": "1954-12-05",
+      "gender": "남성",
+      "campaign_link": "https://github.com/Hanium-Blocker/blocker-backend/wiki/Blocker-API-Document/_edit",
+   },
+   {
+      "number": 3,
+      "name": "안철수",
+      "party": "국민의당",
+      "birth": "1962-01-22",
+      "gender": "남성",
+      "campaign_link": "https://github.com/Hanium-Blocker/blocker-backend/wiki/Blocker-API-Document/_edit",
+   }
+]
+```
+
+**DESCRIPTION OF THE FIELD** [To Top](#api)
+
+key|type|description
+---|---|---
+number|int|기호
+name|string|후보자명
+party|string|정당명
+birth|string|생년월일
+gender|string|성별
+campaign_link|string|유세정보 링크 url
 ---
