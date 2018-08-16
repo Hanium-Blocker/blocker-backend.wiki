@@ -178,7 +178,7 @@ body 없음
       "party": "더불어민주당",
       "birth": "1953-01-24",
       "gender": "남성",
-      "campaign_link": "https://github.com/Hanium-Blocker/blocker-backend/wiki/Blocker-API-Document/_edit",
+      "campaign_link": "https://github.com/Hanium-Blocker/blocker-backend/wiki/Blocker-API-Document/_edit"
    },
    {
       "number": 2,
@@ -186,7 +186,7 @@ body 없음
       "party": "자유한국당",
       "birth": "1954-12-05",
       "gender": "남성",
-      "campaign_link": "https://github.com/Hanium-Blocker/blocker-backend/wiki/Blocker-API-Document/_edit",
+      "campaign_link": "https://github.com/Hanium-Blocker/blocker-backend/wiki/Blocker-API-Document/_edit"
    },
    {
       "number": 3,
@@ -194,7 +194,7 @@ body 없음
       "party": "국민의당",
       "birth": "1962-01-22",
       "gender": "남성",
-      "campaign_link": "https://github.com/Hanium-Blocker/blocker-backend/wiki/Blocker-API-Document/_edit",
+      "campaign_link": "https://github.com/Hanium-Blocker/blocker-backend/wiki/Blocker-API-Document/_edit"
    }
 ]
 ```
