@@ -4,8 +4,18 @@
 
 name | description
 --- | ---
+[sessions](#sessions) | 세션 정보
 [users](#users) | 사용자 계정 정보
 [regions](#regions) | 지역 정보
+---
+
+### sessions
+
+column|datatype|description|PK|FK|NN
+---|---|---|---|---|---
+session_id|VARCHAR(255)|세션 id|ㅇ| |ㅇ
+expires|VARCHAR(255)|세션 만료 시간| | |ㅇ
+data|TEXT|세션 데이터| | |
 ---
 
 ### users
