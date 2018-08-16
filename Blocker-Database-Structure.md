@@ -16,7 +16,7 @@ auth_id|VARCHAR(255)|사용자의 로그인 id|ㅇ| |ㅇ
 password|VARCHAR(255)|암호화된 사용자의 로그인 pw| | |ㅇ
 salt|VARCHAR(255)|pw 암호화를 위한 salt 값| | |ㅇ
 username|VARCHAR(255)|유저 이름| | |ㅇ
-gender|VARCHAR(255)|성별| |ㅇ|ㅇ
+gender|VARCHAR(255)|성별| | |ㅇ
 birth|DATE|생년월일| | |ㅇ
 tel|VARCHAR(255)|전화번호| | |ㅇ
 region_id|INT(2)|지역 id| |ㅇ|ㅇ
