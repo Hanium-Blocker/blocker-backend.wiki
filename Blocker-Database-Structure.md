@@ -25,7 +25,7 @@ region_id|INT(2)|지역 id| |ㅇ|ㅇ
 ### regions
 
 column|datatype|description|PK|FK|NN|AI
----|---|---|---|---|---
+---|---|---|---|---|---|---
 id|INT(2)|지역 id|ㅇ| |ㅇ|ㅇ|
 name|VARCHAR(255)|지역 이름| | |ㅇ| |
 ---
