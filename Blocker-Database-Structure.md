@@ -6,7 +6,6 @@ name | description
 --- | ---
 [sessions](#sessions) | 세션 정보
 [users](#users) | 사용자 계정 정보
-[regions](#regions) | 지역 정보
 [candidates](#candidates) | 후보자 정보
 [elections](#elections) | 선거유형 정보
 [parties](#parties) | 정당 정보
@@ -32,15 +31,7 @@ name|VARCHAR(255)|유저 이름| | |ㅇ
 gender|VARCHAR(255)|성별| | |ㅇ
 birth|DATE|생년월일| | |ㅇ
 tel|VARCHAR(255)|전화번호| | |ㅇ
-region_id|INT(2)|지역 id| |ㅇ|ㅇ
----
-
-### regions
-
-column|datatype|description|PK|FK|NN|AI
----|---|---|---|---|---|---
-id|INT(2)|지역 id|ㅇ| |ㅇ|ㅇ|
-name|VARCHAR(255)|지역 이름| | |ㅇ| |
+region|VARCHAR(255)|지역| | |ㅇ
 ---
 
 ### candidates
