@@ -173,6 +173,7 @@ body 없음
 ```json
 [
    {
+      "election_id": 1,
       "number": 1,
       "name": "문재인",
       "party": "더불어민주당",
@@ -181,6 +182,7 @@ body 없음
       "campaign_link": "https://github.com/Hanium-Blocker/blocker-backend/wiki/Blocker-API-Document/_edit"
    },
    {
+      "election_id": 1,
       "number": 2,
       "name": "홍준표",
       "party": "자유한국당",
@@ -189,6 +191,7 @@ body 없음
       "campaign_link": "https://github.com/Hanium-Blocker/blocker-backend/wiki/Blocker-API-Document/_edit"
    },
    {
+      "election_id": 1,
       "number": 3,
       "name": "안철수",
       "party": "국민의당",
