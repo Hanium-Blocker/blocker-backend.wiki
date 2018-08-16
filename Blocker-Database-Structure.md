@@ -19,4 +19,4 @@ gender_id|TINYINT(1)|성별 id| |ㅇ|ㅇ
 birth|DATE|생년월일| | |ㅇ
 tel|VARCHAR(255)|전화번호| | |ㅇ
 region_id|INT(2)|지역 id| |ㅇ|ㅇ
---
+---
