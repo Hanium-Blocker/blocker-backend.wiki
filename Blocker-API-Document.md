@@ -137,16 +137,16 @@ body 없음
 ```json
 [
    {
-      "election_id": 1,
-      "election_name": "제16대 대통령선거"
+      "id": 1,
+      "name": "제16대 대통령선거"
    },
    {
-      "election_id": 2,
-      "election_name": "제17대 대통령선거"
+      "id": 2,
+      "name": "제17대 대통령선거"
    },
    {
-      "election_id": 3,
-      "election_name": "제18대 대통령선거"
+      "id": 3,
+      "name": "제18대 대통령선거"
    }
 ]
 ```
@@ -155,8 +155,8 @@ body 없음
 
 key|type|description
 ---|---|---
-election_id|int|선거유형 id
-election_name|string|선거유형
+id|int|선거유형 id
+name|string|선거유형
 ---
 
 ### 후보자 조회하기
