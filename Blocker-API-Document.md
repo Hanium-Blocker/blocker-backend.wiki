@@ -26,8 +26,8 @@ POST /auth/login
 
 ```json
 {
-   "id": "jobata",
-   "pw": "1234"
+   "auth_id": "jobata",
+   "password": "1234"
 }
 ```
 
