@@ -2,7 +2,7 @@
 
 ## HOST
 
-[http://localhost:3000/](http://localhost:3000/)
+[http://54.180.41.144:3000/](http://54.180.41.144:3000/)
 
 ## API
 
