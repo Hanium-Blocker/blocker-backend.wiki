@@ -12,13 +12,13 @@ name | method | uri
 [회원가입](#회원가입) | POST | /auth/register
 [전체 선거유형 조회하기](#전체-선거유형-조회하기) | GET | /user/election
 [단일 선거유형 추가하기](#단일-선거유형-추가하기) | POST | /user/election
-[단일 선거유형 조회하기](#단일-선거유형-조회하기) | GET | /user/election/{electionId}
 [단일 선거유형 수정하기](#단일-선거유형-수정하기) | PUT | /user/election/{electionId}
 [단일 선거유형 삭제하기](#단일-선거유형-삭제하기) | DELETE | /user/election/{electionId}
 [전체 후보자 조회하기](#전체-후보자-조회하기) | GET | /user/election/{electionId}/candidate
 [단일 후보자 추가하기](#단일-후보자-추가하기) | POST | /user/election/{electionId}/candidate
-[단일 후보자 조회하기](#단일-후보자-조회하기) | GET | /user/election/{electionId}/candidate/{candidateId}
-
+[단일 후보자 조회하기](#단일-후보자-조회하기) | GET | /user/election/{electionId}/candidate/{number}
+[단일 후보자 수정하기](#단일-후보자-수정하기) | PUT | /user/election/{electionId}/candidate/{number}
+[단일 후보자 삭제하기](#단일-후보자-삭제하기) | DELETE | /user/election/{electionId}/candidate/{number}
 ---
 
 ### 로그인
@@ -130,7 +130,7 @@ tel|string|전화번호
 region|string|지역
 ---
 
-### 선거유형 조회하기
+### 전체 선거유형 조회하기
 
 **URI**
 ```
@@ -166,7 +166,133 @@ id|int|선거유형 id
 name|string|선거유형
 ---
 
-### 후보자 조회하기
+### 단일 선거유형 추가하기
+
+**URI**
+```
+POST /user/election
+```
+**REQUEST**
+```json
+{
+   "name": "제19대 대통령선거"
+}
+```
+**RESPONSE**
+
+단일 선거유형 추가 성공 / 200 : OK
+```json
+{
+   "code": 200,
+   "message": "OK"
+}
+```
+
+선거유형 중복 오류 / 409 : CONFLICT
+```json
+{
+   "code": 409,
+   "message": "CONFLICT"
+}
+```
+
+서버 오류 / 500 : INTERNAL SERVER ERROR
+```json
+{
+   "code": 500,
+   "message": "INTERNAL SERVER ERROR"
+}
+```
+
+**DESCRIPTION OF THE FIELD** [To Top](#api)
+
+key|type|description
+---|---|---
+name|string|선거유형
+---
+
+### 단일 선거유형 수정하기
+
+**URI**
+```
+PUT /user/election/{electionId}
+```
+**REQUEST**
+```json
+{
+   "name": "제19대 대통령선거"
+}
+```
+**RESPONSE**
+
+단일 선거유형 수정 성공 / 200 : OK
+```json
+{
+   "code": 200,
+   "message": "OK"
+}
+```
+
+선거유형 중복 오류 / 409 : CONFLICT
+```json
+{
+   "code": 409,
+   "message": "CONFLICT"
+}
+```
+
+서버 오류 / 500 : INTERNAL SERVER ERROR
+```json
+{
+   "code": 500,
+   "message": "INTERNAL SERVER ERROR"
+}
+```
+
+**DESCRIPTION OF THE FIELD** [To Top](#api)
+
+key|type|description
+---|---|---
+name|string|선거유형
+---
+
+### 단일 선거유형 삭제하기
+
+**URI**
+```
+DELETE /user/election/{electionId}
+```
+**REQUEST**
+```json
+body 없음
+```
+**RESPONSE**
+
+단일 선거유형 삭제 성공 / 200 : OK
+```json
+{
+   "code": 200,
+   "message": "OK"
+}
+```
+
+서버 오류 / 500 : INTERNAL SERVER ERROR
+```json
+{
+   "code": 500,
+   "message": "INTERNAL SERVER ERROR"
+}
+```
+
+**DESCRIPTION OF THE FIELD** [To Top](#api)
+
+key|type|description
+---|---|---
+code|int|http 상태코드
+message|string|매세지
+---
+
+### 전체 후보자 조회하기
 
 **URI**
 ```
@@ -220,4 +346,184 @@ party|string|정당명
 birth|string|생년월일
 gender|string|성별
 campaign_link|string|유세정보 링크 url
+---
+
+### 단일 후보자 추가하기
+
+**URI**
+```
+POST /user/election/{electionId}/candidate
+```
+**REQUEST**
+```json
+{
+   "number": 5,
+   "name": "홍길동",
+   "party": "정정당당",
+   "birth": "1945-04-05",
+   "gender": "남성",
+   "campaign_link": "https://github.com/Hanium-Blocker"
+}
+```
+**RESPONSE**
+
+단일 후보자 추가 성공 / 200 : OK
+```json
+{
+   "code": 200,
+   "message": "OK"
+}
+```
+
+후보자 기호 중복 오류 / 409 : CONFLICT
+```json
+{
+   "code": 409,
+   "message": "CONFLICT"
+}
+```
+
+서버 오류 / 500 : INTERNAL SERVER ERROR
+```json
+{
+   "code": 500,
+   "message": "INTERNAL SERVER ERROR"
+}
+```
+
+**DESCRIPTION OF THE FIELD** [To Top](#api)
+
+key|type|description
+---|---|---
+number|int|기호
+name|string|후보자명
+party|string|정당명
+birth|string|생년월일
+gender|string|성별
+campaign_link|string|유세정보 링크 url
+---
+
+### 단일 후보자 조회하기
+
+**URI**
+```
+GET /user/election/{electionId}/candidate/{number}
+```
+**REQUEST**
+```json
+body 없음
+```
+**RESPONSE**
+```json
+{
+   "election_id": 1,
+   "number": 5,
+   "name": "홍길동",
+   "party": "정정당당",
+   "birth": "1945-04-05",
+   "gender": "남성",
+   "campaign_link": "https://github.com/Hanium-Blocker"
+}
+```
+
+**DESCRIPTION OF THE FIELD** [To Top](#api)
+
+key|type|description
+---|---|---
+election_id|int|선거유형 id
+number|int|기호
+name|string|후보자명
+party|string|정당명
+birth|string|생년월일
+gender|string|성별
+campaign_link|string|유세정보 링크 url
+---
+
+### 단일 후보자 수정하기
+
+**URI**
+```
+PUT /user/election/{electionId}/candidate/{number}
+```
+**REQUEST**
+```json
+{
+   "number": 1,
+   "name": "홍길동",
+   "party": "정정당당",
+   "birth": "1945-04-05",
+   "gender": "남성",
+   "campaign_link": "https://github.com/Hanium-Blocker"
+}
+```
+**RESPONSE**
+단일 후보자 수정 성공 / 200 : OK
+```json
+{
+   "code": 200,
+   "message": "OK"
+}
+```
+
+후보자 기호 중복 오류 / 409 : CONFLICT
+```json
+{
+   "code": 409,
+   "message": "CONFLICT"
+}
+```
+
+서버 오류 / 500 : INTERNAL SERVER ERROR
+```json
+{
+   "code": 500,
+   "message": "INTERNAL SERVER ERROR"
+}
+```
+
+**DESCRIPTION OF THE FIELD** [To Top](#api)
+
+key|type|description
+---|---|---
+number|int|기호
+name|string|후보자명
+party|string|정당명
+birth|string|생년월일
+gender|string|성별
+campaign_link|string|유세정보 링크 url
+---
+
+### 단일 후보자 삭제하기
+
+**URI**
+```
+DELETE /user/election/{electionId}/candidate/{number}
+```
+**REQUEST**
+```json
+body 없음
+```
+**RESPONSE**
+단일 후보자 삭제 성공 / 200 : OK
+```json
+{
+   "code": 200,
+   "message": "OK"
+}
+```
+
+서버 오류 / 500 : INTERNAL SERVER ERROR
+```json
+{
+   "code": 500,
+   "message": "INTERNAL SERVER ERROR"
+}
+```
+
+**DESCRIPTION OF THE FIELD** [To Top](#api)
+
+key|type|description
+---|---|---
+code|int|http 상태코드
+message|string|메세지
 ---
