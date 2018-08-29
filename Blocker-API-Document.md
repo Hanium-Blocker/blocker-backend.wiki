@@ -10,8 +10,15 @@ name | method | uri
 --- | --- | ---
 [로그인](#로그인) | POST | /auth/login
 [회원가입](#회원가입) | POST | /auth/register
-[선거유형 조회하기](#선거유형-조회하기) | GET | /user/election
-[후보자 조회하기](#후보자-조회하기) | GET | /user/election/{electionId}/candidate
+[전체 선거유형 조회하기](#전체-선거유형-조회하기) | GET | /user/election
+[단일 선거유형 추가하기](#단일-선거유형-추가하기) | POST | /user/election
+[단일 선거유형 조회하기](#단일-선거유형-조회하기) | GET | /user/election/{electionId}
+[단일 선거유형 수정하기](#단일-선거유형-수정하기) | PUT | /user/election/{electionId}
+[단일 선거유형 삭제하기](#단일-선거유형-삭제하기) | DELETE | /user/election/{electionId}
+[전체 후보자 조회하기](#전체-후보자-조회하기) | GET | /user/election/{electionId}/candidate
+[단일 후보자 추가하기](#단일-후보자-추가하기) | POST | /user/election/{electionId}/candidate
+[단일 후보자 조회하기](#단일-후보자-조회하기) | GET | /user/election/{electionId}/candidate/{candidateId}
+
 ---
 
 ### 로그인
