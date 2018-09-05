@@ -44,6 +44,7 @@ party|VARCHAR(255)|정당명| | |ㅇ
 birth|DATE|생년월일| | |ㅇ
 gender|VARCHAR(255)|성별| | |ㅇ
 campaign_link|VARCHAR(255)|유세 정보 링크| | |ㅇ
+image_file|VARCHAR(255)|이미지 파일 링크| | |
 ---
 
 ### elections
