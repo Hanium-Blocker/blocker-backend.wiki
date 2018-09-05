@@ -367,7 +367,7 @@ POST /user/election/{electionId}/candidate
    "birth": "1945-04-05",
    "gender": "남성",
    "campaign_link": "https://github.com/Hanium-Blocker",
-   "image_file": "https://github.com/Hanium-Blocker/blocker-backend/wiki/Blocker-API-Document"
+   "image_file": file
 }
 ```
 **RESPONSE**
@@ -406,7 +406,7 @@ party|string|정당명
 birth|string|생년월일
 gender|string|성별
 campaign_link|string|유세정보 링크 url
-image_file|string|이미지 파일 링크 url
+image_file|file|이미지 파일
 ---
 
 ### 단일 후보자 조회하기
@@ -462,7 +462,7 @@ PUT /user/election/{electionId}/candidate/{number}
    "birth": "1945-04-05",
    "gender": "남성",
    "campaign_link": "https://github.com/Hanium-Blocker",
-   "image_file": "https://github.com/Hanium-Blocker/blocker-backend/wiki/Blocker-API-Document"
+   "image_file": file
 }
 ```
 **RESPONSE**
@@ -500,7 +500,7 @@ party|string|정당명
 birth|string|생년월일
 gender|string|성별
 campaign_link|string|유세정보 링크 url
-image_file|string|이미지 파일 링크 url
+image_file|file|이미지 파일
 ---
 
 ### 단일 후보자 삭제하기
