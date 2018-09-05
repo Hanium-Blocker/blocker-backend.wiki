@@ -18,6 +18,7 @@ name | method | uri
 [단일 후보자 추가하기](#단일-후보자-추가하기) | POST | /user/election/{electionId}/candidate
 [단일 후보자 조회하기](#단일-후보자-조회하기) | GET | /user/election/{electionId}/candidate/{number}
 [단일 후보자 수정하기](#단일-후보자-수정하기) | PUT | /user/election/{electionId}/candidate/{number}
+[단일 후보자 사진 수정하기](#단일-후보자-사진-수정하기) | PUT | /user/election/{electionId}/candidate/{number}/{name}
 [단일 후보자 삭제하기](#단일-후보자-삭제하기) | DELETE | /user/election/{electionId}/candidate/{number}
 ---
 
@@ -366,8 +367,7 @@ POST /user/election/{electionId}/candidate
    "party": "정정당당",
    "birth": "1945-04-05",
    "gender": "남성",
-   "campaign_link": "https://github.com/Hanium-Blocker",
-   "image_file": file
+   "campaign_link": "https://github.com/Hanium-Blocker"
 }
 ```
 **RESPONSE**
@@ -406,7 +406,6 @@ party|string|정당명
 birth|string|생년월일
 gender|string|성별
 campaign_link|string|유세정보 링크 url
-image_file|file|이미지 파일
 ---
 
 ### 단일 후보자 조회하기
@@ -461,8 +460,7 @@ PUT /user/election/{electionId}/candidate/{number}
    "party": "정정당당",
    "birth": "1945-04-05",
    "gender": "남성",
-   "campaign_link": "https://github.com/Hanium-Blocker",
-   "image_file": file
+   "campaign_link": "https://github.com/Hanium-Blocker"
 }
 ```
 **RESPONSE**
@@ -500,6 +498,49 @@ party|string|정당명
 birth|string|생년월일
 gender|string|성별
 campaign_link|string|유세정보 링크 url
+---
+
+### 단일 후보자 사진 수정하기
+
+**URI**
+```
+PUT /user/election/{electionId}/candidate/{number}/{name}
+```
+**REQUEST**
+```json
+{
+   "image_file": "file"
+}
+```
+**RESPONSE**
+단일 후보자 수정 성공 / 200 : OK
+```json
+{
+   "code": 200,
+   "message": "OK"
+}
+```
+
+후보자 기호 중복 오류 / 409 : CONFLICT
+```json
+{
+   "code": 409,
+   "message": "CONFLICT"
+}
+```
+
+서버 오류 / 500 : INTERNAL SERVER ERROR
+```json
+{
+   "code": 500,
+   "message": "INTERNAL SERVER ERROR"
+}
+```
+
+**DESCRIPTION OF THE FIELD** [To Top](#api)
+
+key|type|description
+---|---|---
 image_file|file|이미지 파일
 ---
 
