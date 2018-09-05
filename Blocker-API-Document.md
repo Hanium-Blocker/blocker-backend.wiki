@@ -312,7 +312,8 @@ body 없음
       "party": "더불어민주당",
       "birth": "1953-01-24",
       "gender": "남성",
-      "campaign_link": "https://github.com/Hanium-Blocker/blocker-backend/wiki/Blocker-API-Document/_edit"
+      "campaign_link": "https://github.com/Hanium-Blocker/blocker-backend/wiki/Blocker-API-Document",
+      "image_file": "https://github.com/Hanium-Blocker/blocker-backend/wiki/Blocker-API-Document"
    },
    {
       "election_id": 1,
@@ -321,7 +322,8 @@ body 없음
       "party": "자유한국당",
       "birth": "1954-12-05",
       "gender": "남성",
-      "campaign_link": "https://github.com/Hanium-Blocker/blocker-backend/wiki/Blocker-API-Document/_edit"
+      "campaign_link": "https://github.com/Hanium-Blocker/blocker-backend/wiki/Blocker-API-Document",
+      "image_file": "https://github.com/Hanium-Blocker/blocker-backend/wiki/Blocker-API-Document"
    },
    {
       "election_id": 1,
@@ -330,7 +332,8 @@ body 없음
       "party": "국민의당",
       "birth": "1962-01-22",
       "gender": "남성",
-      "campaign_link": "https://github.com/Hanium-Blocker/blocker-backend/wiki/Blocker-API-Document/_edit"
+      "campaign_link": "https://github.com/Hanium-Blocker/blocker-backend/wiki/Blocker-API-Document",
+      "image_file": "https://github.com/Hanium-Blocker/blocker-backend/wiki/Blocker-API-Document"
    }
 ]
 ```
@@ -346,6 +349,7 @@ party|string|정당명
 birth|string|생년월일
 gender|string|성별
 campaign_link|string|유세정보 링크 url
+image_file|string|이미지 파일 링크 url
 ---
 
 ### 단일 후보자 추가하기
@@ -362,7 +366,8 @@ POST /user/election/{electionId}/candidate
    "party": "정정당당",
    "birth": "1945-04-05",
    "gender": "남성",
-   "campaign_link": "https://github.com/Hanium-Blocker"
+   "campaign_link": "https://github.com/Hanium-Blocker",
+   "image_file": "https://github.com/Hanium-Blocker/blocker-backend/wiki/Blocker-API-Document"
 }
 ```
 **RESPONSE**
@@ -401,6 +406,7 @@ party|string|정당명
 birth|string|생년월일
 gender|string|성별
 campaign_link|string|유세정보 링크 url
+image_file|string|이미지 파일 링크 url
 ---
 
 ### 단일 후보자 조회하기
@@ -422,7 +428,8 @@ body 없음
    "party": "정정당당",
    "birth": "1945-04-05",
    "gender": "남성",
-   "campaign_link": "https://github.com/Hanium-Blocker"
+   "campaign_link": "https://github.com/Hanium-Blocker",
+   "image_file": "https://github.com/Hanium-Blocker/blocker-backend/wiki/Blocker-API-Document"
 }
 ```
 
@@ -437,6 +444,7 @@ party|string|정당명
 birth|string|생년월일
 gender|string|성별
 campaign_link|string|유세정보 링크 url
+image_file|string|이미지 파일 링크 url
 ---
 
 ### 단일 후보자 수정하기
@@ -453,7 +461,8 @@ PUT /user/election/{electionId}/candidate/{number}
    "party": "정정당당",
    "birth": "1945-04-05",
    "gender": "남성",
-   "campaign_link": "https://github.com/Hanium-Blocker"
+   "campaign_link": "https://github.com/Hanium-Blocker",
+   "image_file": "https://github.com/Hanium-Blocker/blocker-backend/wiki/Blocker-API-Document"
 }
 ```
 **RESPONSE**
@@ -491,6 +500,7 @@ party|string|정당명
 birth|string|생년월일
 gender|string|성별
 campaign_link|string|유세정보 링크 url
+image_file|string|이미지 파일 링크 url
 ---
 
 ### 단일 후보자 삭제하기
